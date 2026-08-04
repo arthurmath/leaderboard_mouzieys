@@ -14,6 +14,14 @@ import {
 const BLOB_PATHNAME = "scores.json";
 const LOCAL_PATH = path.join(process.cwd(), "data", "scores.json");
 
+function useBlobStorage(): boolean {
+  return Boolean(
+    process.env.VERCEL ||
+      process.env.BLOB_READ_WRITE_TOKEN ||
+      process.env.BLOB_STORE_ID
+  );
+}
+
 function emptyScores(): Record<PlayerName, number> {
   return Object.fromEntries(PLAYERS.map((p) => [p.name, 0])) as Record<PlayerName, number>;
 }
@@ -50,11 +58,9 @@ function normalizeData(raw: Partial<LeaderboardData>): LeaderboardData {
 }
 
 async function readFromBlob(): Promise<LeaderboardData | null> {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) return null;
+  if (!useBlobStorage()) return null;
   try {
-    const meta = await head(BLOB_PATHNAME, {
-      token: process.env.BLOB_READ_WRITE_TOKEN,
-    });
+    const meta = await head(BLOB_PATHNAME);
     const res = await fetch(meta.url);
     if (!res.ok) return null;
     return normalizeData(await res.json());
@@ -64,14 +70,10 @@ async function readFromBlob(): Promise<LeaderboardData | null> {
 }
 
 async function writeToBlob(data: LeaderboardData): Promise<void> {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) {
-    throw new Error("BLOB_READ_WRITE_TOKEN manquant — requis pour sauvegarder sur Vercel");
-  }
   await put(BLOB_PATHNAME, JSON.stringify(data, null, 2), {
     access: "public",
     addRandomSuffix: false,
     allowOverwrite: true,
-    token: process.env.BLOB_READ_WRITE_TOKEN,
     contentType: "application/json",
   });
 }
@@ -102,7 +104,7 @@ export async function saveLeaderboardData(data: LeaderboardData): Promise<Leader
     lastUpdated: new Date().toISOString(),
   };
 
-  if (process.env.BLOB_READ_WRITE_TOKEN) {
+  if (useBlobStorage()) {
     await writeToBlob(toSave);
   } else {
     await writeToFile(toSave);
