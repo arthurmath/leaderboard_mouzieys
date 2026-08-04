@@ -17,6 +17,16 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Olympiades Mouzieys 🏆",
   description: "Classement des Olympiades entre amis — vacances Mouzieys",
+  manifest: "/manifest.json",
+  icons: {
+    icon: [{ url: "/logo.png", type: "image/png" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  appleWebApp: {
+    capable: true,
+    title: "Olympiades Mouzieys",
+    statusBarStyle: "black-translucent",
+  },
 };
 
 export default function RootLayout({
