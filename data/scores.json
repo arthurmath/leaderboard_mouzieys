@@ -2,7 +2,8 @@
   "games": [
     { "gameId": "tir-arc", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "foot", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
-    { "gameId": "basket", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
+    { "gameId": "basket-tirs", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
+    { "gameId": "basket-3v3", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "cocktails", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "cache-cache", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "poker", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },

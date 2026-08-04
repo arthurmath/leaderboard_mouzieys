@@ -10,7 +10,8 @@ export const PLAYERS = [
 export const GAMES = [
   { id: "tir-arc", name: "Tir à l'arc", emoji: "🏹" },
   { id: "foot", name: "Foot", emoji: "⚽" },
-  { id: "basket", name: "Basket", emoji: "🏀" },
+  { id: "basket-tirs", name: "Basket tirs", emoji: "🏀" },
+  { id: "basket-3v3", name: "Basket 3v3", emoji: "🏀" },
   { id: "cocktails", name: "Cocktails", emoji: "🍹" },
   { id: "cache-cache", name: "Cache-cache", emoji: "🙈" },
   { id: "poker", name: "Poker", emoji: "🃏" },
