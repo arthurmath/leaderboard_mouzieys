@@ -69,7 +69,7 @@ export default async function Home() {
             </p>
           )}
           <AdminButton />
-          <p className="text-sm text-white/30">Fait avec ❤️ pour les Mouzieys</p>
+          <p className="text-sm text-white/30">Fait avec ❤️ pour Mouzieys</p>
         </footer>
       </div>
     </main>

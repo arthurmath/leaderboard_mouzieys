@@ -14,7 +14,7 @@ export function RankingsList({ rankings }: RankingsListProps) {
           className="group flex items-center gap-3 rounded-2xl bg-white/10 backdrop-blur-sm px-4 py-3 transition-all hover:bg-white/15 hover:scale-[1.01]"
         >
           <span className="w-8 text-center text-lg font-black text-white/60">
-            {player.rank <= 3 ? ["🥇", "🥈", "🥉"][player.rank - 1] : `#${player.rank}`}
+            {player.rank <= 3 ? ["🥇", "🥈", "🥉"][player.rank - 1] : `${player.rank}`}
           </span>
           <PlayerAvatar name={player.name} size="sm" />
           <div className="flex-1 min-w-0">
