@@ -3,28 +3,34 @@ import type { PlayerRanking } from "@/lib/config";
 
 const MEDALS = ["🥇", "🥈", "🥉"];
 
+const RANK_HEIGHTS: Record<number, string> = {
+  1: "h-40",
+  2: "h-28",
+  3: "h-24",
+};
+
 interface PodiumProps {
   topThree: PlayerRanking[];
 }
 
 export function Podium({ topThree }: PodiumProps) {
-  const ordered = [
-    topThree.find((p) => p.rank === 2),
-    topThree.find((p) => p.rank === 1),
-    topThree.find((p) => p.rank === 3),
-  ].filter(Boolean) as PlayerRanking[];
+  const rankOrder = [2, 1, 3];
+  const columns = rankOrder.flatMap((rank) =>
+    topThree.filter((p) => p.rank === rank)
+  );
 
-  const heights = ["h-28", "h-40", "h-24"];
-  const delays = ["animation-delay-200", "animation-delay-0", "animation-delay-400"];
+  if (columns.length === 0) return null;
 
   return (
-    <div className="flex items-end justify-center gap-3 sm:gap-6 px-2">
-      {ordered.map((player, i) => {
+    <div className="flex items-end justify-center gap-3 sm:gap-6 px-2 flex-wrap">
+      {columns.map((player, i) => {
         const isFirst = player.rank === 1;
+        const height = RANK_HEIGHTS[player.rank] ?? "h-24";
+
         return (
           <div
             key={player.name}
-            className={`flex flex-col items-center ${delays[i]}`}
+            className="flex flex-col items-center"
             style={{ animationDelay: `${i * 100}ms` }}
           >
             <div
@@ -52,7 +58,7 @@ export function Podium({ topThree }: PodiumProps) {
               {player.total} pts
             </p>
             <div
-              className={`w-20 sm:w-28 ${heights[i]} rounded-t-2xl flex items-end justify-center pb-3 transition-all duration-500 ${
+              className={`w-20 sm:w-28 ${height} rounded-t-2xl flex items-end justify-center pb-3 transition-all duration-500 ${
                 isFirst ? "animate-pulse-glow" : ""
               }`}
               style={{
