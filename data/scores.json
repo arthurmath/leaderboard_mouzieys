@@ -12,6 +12,7 @@
     { "gameId": "roulage", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "pharmacie", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "flip-pong", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
+    { "gameId": "beer-pong", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "karting", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } }
   ],
   "awards": {
