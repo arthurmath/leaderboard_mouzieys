@@ -20,6 +20,7 @@ export const GAMES = [
   { id: "roulage", name: "Concours de vitesse de roulage", emoji: "🛞" },
   { id: "pharmacie", name: "Pharmacie Orlane", emoji: "💊" },
   { id: "flip-pong", name: "Flip pong", emoji: "🥤" },
+  { id: "beer-pong", name: "Beer pong", emoji: "🍺" },
   { id: "karting", name: "Karting", emoji: "🏎️" },
 ] as const;
 
