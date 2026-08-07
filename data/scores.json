@@ -9,6 +9,7 @@
     { "gameId": "poker", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "natation", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "coin-coin", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
+    { "gameId": "coin-coin-table", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "roulage", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "pharmacie", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
     { "gameId": "flip-pong", "scores": { "Arthur": 0, "Vic": 0, "Orlane": 0, "Raph": 0, "Jean": 0, "Pl": 0 } },
