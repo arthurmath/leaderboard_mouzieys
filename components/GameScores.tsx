@@ -22,7 +22,7 @@ export function RankingsList({ rankings }: RankingsListProps) {
             {player.awards.length > 0 && (
               <p className="text-xs text-white/50 truncate">
                 {player.awards.map((a) => {
-                  const award = { baton: "🪵", caillou: "🪨", photo: "📸" }[a];
+                  const award = { photo: "📸" }[a];
                   return award;
                 }).join(" ")}
               </p>

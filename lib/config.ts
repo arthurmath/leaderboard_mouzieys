@@ -23,11 +23,11 @@ export const GAMES = [
   { id: "flip-pong", name: "Flip pong", emoji: "🥤" },
   { id: "beer-pong", name: "Beer pong", emoji: "🍺" },
   { id: "karting", name: "Karting", emoji: "🏎️" },
+  { id: "beau-baton", name: "+ Beau bâton", emoji: "🪵" },
+  { id: "beau-cailloux", name: "+ Beau cailloux", emoji: "🪨" },
 ] as const;
 
 export const SPECIAL_AWARDS = [
-  { id: "baton", name: "Beau Bâton", emoji: "🪵", bonus: 3 },
-  { id: "caillou", name: "Beau Caillou", emoji: "🪨", bonus: 3 },
   { id: "photo", name: "Belle photo", emoji: "📸", bonus: 3 },
 ] as const;
 

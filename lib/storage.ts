@@ -29,7 +29,7 @@ function emptyScores(): Record<PlayerName, number> {
 function defaultData(): LeaderboardData {
   return {
     games: GAMES.map((g) => ({ gameId: g.id, scores: emptyScores() })),
-    awards: { baton: null, caillou: null, photo: null },
+    awards: { photo: null },
     lastUpdated: undefined,
   };
 }
