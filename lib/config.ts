@@ -17,7 +17,7 @@ export const GAMES = [
   { id: "poker", name: "Poker", emoji: "🃏" },
   { id: "natation", name: "Natation désynchronisée", emoji: "🏊" },
   { id: "coin-coin", name: "Coin coin géant", emoji: "🦆" },
-  { id: "coin-coin-table", name: "Coin coin table", emoji: "🦆" },
+  { id: "coin-coin-table", name: "Coin coin table", emoji: "🥃" },
   { id: "roulage", name: "Concours de vitesse de roulage", emoji: "🛞" },
   { id: "pharmacie", name: "Pharmacie Orlane", emoji: "💊" },
   { id: "flip-pong", name: "Flip pong", emoji: "🥤" },
