@@ -63,10 +63,8 @@ export function GameScores({ rankings }: GameScoresProps) {
     <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {GAMES.map((game) => {
         const max = maxPerGame(game.id);
-        const sorted = [...rankings].sort(
-          (a, b) => (b.gameScores[game.id] ?? 0) - (a.gameScores[game.id] ?? 0)
-        );
-        const winner = sorted[0];
+        const gameScores = rankings.map((r) => r.gameScores[game.id] ?? 0);
+        const topScore = Math.max(...gameScores, 0);
 
         return (
           <div
@@ -80,7 +78,7 @@ export function GameScores({ rankings }: GameScoresProps) {
             <div className="space-y-1.5">
               {PLAYERS.map((player) => {
                 const score = rankings.find((r) => r.name === player.name)?.gameScores[game.id] ?? 0;
-                const isWinner = winner?.name === player.name && score > 0;
+                const isWinner = score > 0 && score === topScore;
                 return (
                   <div key={player.name} className="flex items-center gap-2">
                     <span className="w-14 text-xs font-semibold text-white/70 truncate">
