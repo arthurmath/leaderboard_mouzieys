@@ -128,10 +128,10 @@ export function AdminTable({ initialData }: AdminTableProps) {
 
       <div className="glass-card overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[640px] border-collapse">
+          <table className="w-full min-w-[640px] border-collapse table-fixed sm:table-auto">
             <thead>
               <tr className="border-b border-white/10">
-                <th className="sticky left-0 z-10 bg-[#1e2a4a] px-4 py-3 text-left text-sm font-bold text-white/70">
+                <th className="sticky left-0 z-10 w-[140px] bg-[#1e2a4a] px-2 py-3 text-left text-sm font-bold text-white/70 sm:w-auto sm:px-4">
                   Épreuve
                 </th>
                 {PLAYERS.map((player) => (
@@ -167,9 +167,13 @@ export function AdminTable({ initialData }: AdminTableProps) {
                       </tr>
                     )}
                     <tr className="border-b border-white/5 hover:bg-white/5 transition-colors">
-                      <td className="sticky left-0 z-10 bg-[#1a2440] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap">
-                        <span className="mr-2">{row.emoji}</span>
-                        {row.label}
+                      <td className="sticky left-0 z-10 w-[140px] bg-[#1a2440] px-2 py-2 text-sm font-semibold text-white sm:w-auto sm:px-4">
+                        <div className="flex min-w-0 items-center gap-1 sm:gap-2">
+                          <span className="shrink-0">{row.emoji}</span>
+                          <span className="truncate sm:overflow-visible sm:text-clip">
+                            {row.label}
+                          </span>
+                        </div>
                       </td>
                       {PLAYERS.map((player) =>
                         isAward ? (
