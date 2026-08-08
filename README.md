@@ -1,4 +1,3 @@
-# Classement des Olympiades entre amis — vacances Mouzieys
+# Classement des Olympiades entre amis 
 
-
-chacun peu upload ses photos dans l'appli
+Vacances Mouzieys
